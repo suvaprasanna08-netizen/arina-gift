@@ -1,0 +1,6 @@
+{
+  "name": "Маленькое зимнее чудо для Арины",
+  "description": "Интерактивная зимняя сказка-подарок на Рождество и Новый 2027 год для Арины.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
